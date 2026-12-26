@@ -2,7 +2,7 @@
 
 title: Mylab 研发记录（一）在电脑里搭了个无人机实验室
 published: 2026-12-27
-description: 飞机起飞了，悬停了，又降落了。都挺好，问题是我全程没看见飞机。
+description: 飞起来！
 image: ./guide/mylab-01-cover.png
 tags: [Mylab, 无人机, PX4, ROS 2]
 category: Mylab研发记录
