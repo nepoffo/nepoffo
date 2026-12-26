@@ -51,7 +51,7 @@ function rehypePublicImageBase() {
   };
 }
 export default defineConfig({
-	site: "https://zero721.github.io",
+	site: "https://nepoffo.github.io",
 	base: blogBase,
 	trailingSlash: "always",
 	integrations: [
